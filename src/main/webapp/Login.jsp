@@ -18,7 +18,7 @@
                 <div class="field"><label for="password">Password</label><input type="password" id="password" name="password" placeholder="Enter your password" required></div>
                 <div class="form-actions"><button class="btn btn-primary btn-block" type="submit">Login <span aria-hidden="true">→</span></button></div>
             </form>
-            <div class="auth-footer">New to CampusLoop? <a href="Signup.jsp">Create an account</a><br><br><a href="index.jsp">← Back to home</a></div>
+            <div class="auth-footer">New to CampusLoop? <a href="sign.jsp">Create an account</a><br><br><a href="index.jsp">← Back to home</a></div>
         </div>
     </section>
 </main>
